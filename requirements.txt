@@ -1,0 +1,13 @@
+# HW2-Workflow 依赖说明
+#
+# 本项目**零第三方依赖**，仅使用 Python 标准库（Python >= 3.9）：
+#   argparse / ast / json / os / re / time / typing / concurrent.futures / dataclasses
+#
+# DeepSeek 在线配置使用 Python 标准库，无需额外安装依赖。
+# DEEPSEEK_API_KEY  在当前终端设置密钥，命令见 README.md。
+# DEEPSEEK_MODEL    可选，默认 deepseek-flash。
+# 默认接口地址为 https://api.deepseek.com
+#
+# 开发/测试同样无需额外依赖（默认强制离线，不访问网络）：
+#   python -m unittest tests.test_workflow -v
+#   python main.py --offline demo
